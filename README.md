@@ -9,12 +9,12 @@ Usually because it doesn't exist, and got annoyed enough to build it myself.
 [![l](https://skillicons.dev/icons?i=go,py,c,cpp&perline=10)](https://skillicons.dev)
 
 ## stuff being built
-**[SoundFirewall](https://github.com/AngeLz79/SoundFirewall)** - new invention to fix windows poor audio handling\
+**[SoundFirewall](https://github.com/AngeLz79/SoundFirewall)** - new invention to fix windows poor audio handling
 
 ## some stuff that was built
 **Ather** - software, infrastructure, and various questionable engineering decisions.\
 **Ather Archive** - large scale single system storage and retrieval infrastructure.\
-**Ather Zero** - A system to compress a huge amount of the internet into Ather Archive\
+**Ather Zero** - A system to compress a huge amount of the internet into Ather Archive
 
 ### Contact
 [Email](mailto:angelz@ather1.net)
