@@ -6,7 +6,7 @@ Usually because it doesn't exist, and got annoyed enough to build it myself.
 ## What I Use / Skilled at
 [![s](https://skillicons.dev/icons?i=html,css,js,ts,nodejs,discordjs,linux,visualstudio,vscode,react,nextjs,mysql,cassandra,regex,lua&perline=10)](https://skillicons.dev)
 ## What I am trying to use / Currently Learning
-[![l](https://skillicons.dev/icons?i=go,py,c.cs,cpp&perline=10)](https://skillicons.dev)
+[![l](https://skillicons.dev/icons?i=go,py,c,cs,cpp&perline=10)](https://skillicons.dev)
 
 ## stuff being built
 **[SoundFirewall](https://github.com/AngeLz79/SoundFirewall)** - new invention to fix windows poor audio handling
