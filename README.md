@@ -12,7 +12,7 @@ Usually because it doesn't exist, and got annoyed enough to build it myself.
 **[SoundFirewall](https://github.com/AngeLz79/SoundFirewall)** - new invention to fix windows poor audio handling
 
 ## some stuff that was built
-**Ather** - software, infrastructure, and various questionable engineering decisions.\
+**Ather API** - infrastructure operating most of my projects that involve connecting things together.\
 **Ather Archive** - large scale single system storage and retrieval infrastructure.\
 **Ather Zero** - A system to compress a huge amount of the internet into Ather Archive
 
